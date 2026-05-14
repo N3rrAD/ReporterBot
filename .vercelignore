@@ -1,0 +1,7 @@
+.env
+*.sqlite3
+*.sqlite3-*
+*.log
+bot.pid
+__pycache__/
+.venv/
